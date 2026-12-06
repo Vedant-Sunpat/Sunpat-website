@@ -20,6 +20,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     runs-on: ubuntu-latest
 
     steps:
@@ -32,9 +33,10 @@ jobs:
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./sunpat-website
+          path: .
 
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+ions/deploy-pages@v4
 
