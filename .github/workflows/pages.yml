@@ -38,5 +38,4 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
-ions/deploy-pages@v4
 
